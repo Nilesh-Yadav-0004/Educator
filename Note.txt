@@ -1,4 +1,4 @@
 Step 1 :- Create all Folder and file structure.
 Step 2 :- Create a Folder of index.html separately.
 Step 3 :- Download All Images in separate Utils Files.
-Step 4 :- 
+Step 4 :- Create a Navbar of the website first.
